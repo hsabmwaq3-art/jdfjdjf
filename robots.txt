@@ -1,0 +1,34 @@
+# Super Speed Delivery Services - robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://superspeed.ae/sitemap.xml
+
+# Priority crawling for main sections
+Allow: /#home
+Allow: /#services
+Allow: /#coverage
+Allow: /#about
+Allow: /#contact
+
+# Block admin and system files (if any)
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /private/
+Disallow: /*.log$
+Disallow: /backup/
+
+# Allow all search engines to index
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# Crawl delay for courtesy
+Crawl-delay: 1
